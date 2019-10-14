@@ -19,4 +19,21 @@
 * Cada vez que un curso reprueba a un estudiante, se considera la categoría y el tipo del curso para devolver cierta cantidad de créditos al jugador.
 * Cada evaluación que realizan los cursos se representan mediante signos de pregunta que van desde el curso hacia la posición donde se encuentran los estudiantes.
 * Los cursos deben ser representados, visualmente, mediante torres.
-// EN EDICIÓN //
+* Hay distintos tipos de torres.
+* El jugador puede colocar cursos en cada lugar disponible.
+* Al seleccionar un lugar disponible, se puede escoger el tipo de curso que se desea crear.
+* Cada curso tiene un costo en créditos.
+* Se pueden destruir cursos recuperando el 50% de su valor y dejando así un lugar disponible para un nuevo curso.
+* Los estudiantes aparecen por oleadas.
+* Cada oleada es una generación que evoluciona.
+* Los diferentes tipos de estudiantes se representan visualmente como ogros, elfos oscuros, harpías y mercenarios.
+* Cada estudiante tiene atributos como: vida, velocidad, resistencia a los arqueros, magos, artilleros y lanza fuego.
+* Cada generación selecciona a los estudiantes con mejores condiciones y los hace atravesar la zona de validación.
+* Se utiliza un algoritmo genético con el objetivo que cada generación brinde estudiantes con mejores condiciones para recorrer la zona de validación.
+* El algoritmo genético incorpora las técnicas de reproducción: cruce, mutación e inversión.
+* En cada oleada los estudiantes seleccionados para atravesar la zona de validación utilizan Backtracking para encontrar la ruta más corta hacia la zona de aprobación.
+* En cada oleada se escoge el 10% de los estudiantes escogidos y estos deben utilizar Pathfinding A* para encontrar la ruta más corta a la zona de aprobación.
+* Existen dos maneras de jugar: Aprobación individual y aprobación colectiva.
+* Para que un estudiante sea catalogado que llegó a la zona de aprobación debe haber sido evaluado por lo menos por un porcentaje de los cursos que hayan en la zona de validación.
+* Hay un visualizador de estadísticas como generaciones transcurridas, estudiantes reprobados en cada oleada, fitness de cada estudiante de la oleada, nivel de curso, probabilidad de mutaciones y cantidad de mutaciones ocurridas, probabilidad de inversiones y cantidad de inversiones ocurridas.
+* Hay un evolucionador universal que está escrito en Java y un RESTful API que lo unico que controla es el algorítmo genético.
