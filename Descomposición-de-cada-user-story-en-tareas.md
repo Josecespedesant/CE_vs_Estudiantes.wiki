@@ -8,7 +8,7 @@
 
 ## Yo como usuario quiero que haya una zona de validación de un tamaño de 10x10 para poder colocar los cursos de forma estratégica.
 
-## Yo como usuario quiero que el juego valide que los zombis siempre tengan al menos un camino hasta la zona de aprobación para que el juego pueda terminar.
+## Yo como usuario quiero que el juego valide que los zombies siempre tengan al menos un camino hasta la zona de aprobación para que el juego pueda terminar.
 
 ## Yo como usuario quiero que las oleadas ingresen por la parte de abajo de la zona de validación y que la zona de aprobación este arriba para poder ver de mejor manera las oleadas.
 
