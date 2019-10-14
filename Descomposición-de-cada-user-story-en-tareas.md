@@ -1,5 +1,3 @@
-# EN EDICION
-
 ## Yo como usuario quiero que el juego genere oleadas de zombies (estudiantes) con distintas clases y categorías para que haya variedad.
 
 * Definir el número de estudiantes por nueva oleada.
