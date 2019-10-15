@@ -82,11 +82,6 @@
 * Hacer que al ser destruido un curso se devuelva la mitad de los créditos de su valor.
 * Dejar disponible el lugar donde se encontraba el curso destruido.
 
-## Yo como usuario quiero que cada oleada sea una generación que evoluciona conforme pasa el juego para añadir dificultad al juego.
-
-* Definir el algorítmo genético para la mejora de cada generación.
-* Mostrar el número de la oleada en pantalla.
-
 ## Yo como usuario quiero que cada estudiante tenga como atributos: vida, velocidad, resistencia a los arqueros, resistencia a los magos, resistencia a los artilleros y resistencia a los lanzafuegos para que puedan ir mejorando conforme avance el juego.
 
 * Definir la vida del estudiante.
