@@ -14,7 +14,7 @@
 * Asignar los distintos espacios de la zona de validación para la colocación de los cursos.
 * Definir los colores que distinguirán la zona de validación de la zona de aprobación y la zona de salida de los zombies.
 
-## Yo como usuario quiero que el juego valide que los zombies siempre tengan al menos un camino hasta la zona de aprobación para que el juego pueda terminar.
+## Yo como usuario quiero que el juego valide que los cursos no le obstruyan por completo el camino a los estudiantes para que siempre tengan al menos un camino hasta la zona de aprobación y así el juego pueda terminar.
 
 * Verificar que en la zona de validación siempre haya al menos un camino hacia la zona de aprobación.
 * Definir un mensaje por si el jugador trata de bloquear todas las rutas hacia la zona de aprobación.
