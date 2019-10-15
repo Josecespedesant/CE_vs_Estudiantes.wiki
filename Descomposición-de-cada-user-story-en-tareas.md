@@ -4,11 +4,6 @@
 * Establecer las imágenes que representaran los distintos estudiantes.
 * Concretar los atributos de las distintas categorías de estudiantes.
 
-## Yo como usuario quiero poder colocar cursos en zonas específicas para que los estudiantes se enfrenten a estos cursos e impedir que lleguen a la zona de aprobación para que haya un factor de estrategia.
-
-* Definir el mapa donde se podrán colocar los distintos cursos.
-* Establecer la zona de aprobación.
-
 ## Yo como usuario quiero que, después de cada oleada, los estudiantes evolucionen haciendo que estos tengan mejores condiciones para enfrentar los cursos con el fin de que el juego sea cada vez más desafiante.
 
 * Definir los atributos a mejorar por parte de los estudiantes al evolucionar.
