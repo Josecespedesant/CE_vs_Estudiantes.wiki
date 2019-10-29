@@ -1,1 +1,9 @@
-k
+**Backtracking**
+
+
+
+**A Star**
+
+
+
+**Algoritmo Genético**
