@@ -9,7 +9,7 @@ Para implementar este algoritmo se utilizó una matriz que representa el grid de
 
 **Algoritmo Genético**
 
-
+En el algoritmo genético se utilizaron vectores de bits para definir los genes de los individuos.
 
 
 **Evaluación**
