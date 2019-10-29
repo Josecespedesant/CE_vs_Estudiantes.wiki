@@ -13,5 +13,5 @@ En el algoritmo genético se utilizaron vectores de bits para definir los genes 
 
 **A Star**
 
-El algoritmo A Star utiliza también la matriz del grid al igual que en el Backtracking. Aquí el estudiante tiene movimiento en forma diagonal; se hace el cálculo de F, G Y H utilizado la matriz del grid.
+El algoritmo A Star utiliza también la matriz del grid al igual que en el Backtracking. Aquí el estudiante tiene movimiento en forma diagonal; se hace el cálculo de F, G Y H utilizando la matriz del grid.
 
