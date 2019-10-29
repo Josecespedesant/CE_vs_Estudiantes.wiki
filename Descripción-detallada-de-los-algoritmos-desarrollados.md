@@ -8,7 +8,7 @@ Para lograr que los cursos evaluaran a los estudiantes, se trazó una línea des
 
 **Algoritmo Genético**
 
-En el algoritmo genético se utilizaron vectores de bits para definir los genes de los individuos y se definió el fitness en relación a la vida de cada tipo de estudiante. Al seleccionar a los mejores individuos se realiza el cruce obteniendo la mitad de la cadena de bits de un padre y madre y se genera el gen del nuevo individuo. Se establece una probabilidad de mutación de un 1% y una probabilidad de inversión del 1%.
+En el algoritmo genético se utilizaron vectores de bits para definir los genes de los individuos y se definió el fitness en relación a la vida de cada tipo de estudiante. Al seleccionar a los mejores individuos se realiza el cruce obteniendo la mitad de la cadena de bits de un padre y madre y se genera el gen del nuevo individuo. Se establece una probabilidad de mutación de un 5% y una probabilidad de inversión del 1%.
 
 
 **A Star**
