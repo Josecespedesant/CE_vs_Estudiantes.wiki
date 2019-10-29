@@ -4,7 +4,7 @@ Para implementar este algoritmo se utilizó una matriz que representa el grid de
 
 **Evaluación**
 
-Para lograr que los cursos evaluaran a los estudiantes, se trazó una línea desde la ubicación del curso hasta la ubicación del estudiante para que así la evaluación siguiera el curso de esta línea y pudiera impactar al estudiante.
+Para lograr que los cursos evaluaran a los estudiantes, se trazó una línea desde la ubicación del curso hasta la ubicación del estudiante para que así la evaluación siguiera el trayecto de esta línea y pudiera impactar al estudiante.
 
 **Algoritmo Genético**
 
